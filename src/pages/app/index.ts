@@ -30,7 +30,7 @@ export const appList: AppItem[] = [
   { name: '血型遗传', icon: '🩸', desc: '父母血型推算孩子可能的血型概率', path: 'blood-type/index', query: '' },
   { name: '车牌归属地', icon: '🚗', desc: '车牌号段查省份城市，支持新能源绿牌', path: 'plate-city/index', query: '' },
   { name: '身份证解析', icon: '🪪', desc: '身份证号查省份、生日、性别与校验位', path: 'id-card/index', query: '' },
-  { name: '抽奖转盘', icon: '🎰', desc: '自定义奖项的随机转盘，聚会抽奖用', path: 'lucky-wheel/index', query: '' },
+  { name: '抽奖转盘', icon: '🎰', desc: '自定义奖项与权重的转盘，中奖记录留档', path: 'lucky-wheel/index', query: '' },
   { name: '基础代谢', icon: '🔥', desc: 'BMR 与不同运动量的每日热量消耗', path: 'bmr/index', query: '' },
   { name: '时薪计算', icon: '⏱️', desc: '月薪换算时薪、日薪，可保存历史对比', path: 'hourly/index', query: '' },
   { name: '二维码生成', icon: '🔳', desc: '文本、网址、WiFi 生成二维码（QR），可调纠错等级', path: 'qrcode/index', query: '' },
