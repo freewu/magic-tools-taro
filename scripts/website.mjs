@@ -19,7 +19,8 @@ const shotDir = path.join(docsDir, 'screenshots')
 
 const SITE = {
   name: 'Magic 工具箱',
-  tagline: '30 个常用工具，一个应用全搞定',
+  /** 首屏文案里的工具数量跟着 appList 走，新增工具后重跑脚本就自动更新 */
+  taglineOf: (count) => `${count} 个常用工具，一个应用全搞定`,
   description:
     '人民币大小写、BMI、房贷 / 个税 / 复利、单位换算、二维码、世界时间……全部本地计算，不上传、不登录、断网也能用。',
   repo: 'https://github.com/freewu/magic-tools-taro',
@@ -261,6 +262,7 @@ function heroHotspots(apps) {
 
 function buildHtml() {
   const { apps, groups } = buildTools()
+  const tagline = SITE.taglineOf(apps.length)
   const convertCount = apps.filter((app) => app.path.startsWith('convert/')).length
   const categories = groups.map((group) => ({ id: group.id, name: group.name }))
 
@@ -300,11 +302,11 @@ function buildHtml() {
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>${SITE.name} · ${SITE.tagline}</title>
+<title>${SITE.name} · ${tagline}</title>
 <meta name="description" content="${SITE.description}" />
 <meta name="theme-color" content="#0a7cff" media="(prefers-color-scheme: light)" />
 <meta name="theme-color" content="#0a1120" media="(prefers-color-scheme: dark)" />
-<meta property="og:title" content="${SITE.name} · ${SITE.tagline}" />
+<meta property="og:title" content="${SITE.name} · ${tagline}" />
 <meta property="og:description" content="${SITE.description}" />
 <meta property="og:image" content="screenshots/appstore.jpg" />
 <link rel="icon" type="image/png" href="assets/logo.png" />
@@ -360,7 +362,7 @@ function buildHtml() {
     <div class="hero-text">
       <p class="eyebrow">Taro 4 · React 18 · TypeScript</p>
       <h1>${SITE.name}</h1>
-      <p class="hero-tagline">${SITE.tagline}</p>
+      <p class="hero-tagline">${tagline}</p>
       <p class="hero-desc">${SITE.description}</p>
       <div class="hero-actions">
         <a class="primary-btn" href="#tools">查看 ${apps.length} 个工具</a>
