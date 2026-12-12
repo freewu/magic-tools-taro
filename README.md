@@ -90,7 +90,7 @@
 - 历史朝代（年份查询 + 朝代年表）
 - 退休年龄（渐进式延迟法定退休年龄测算）
 - 退休金计算（基础养老金 + 个人账户养老金估算）
-- 抽奖转盘（自定义奖项随机抽取）
+- 抽奖转盘（奖项可设权重与扇区配色，带权抽取 + 中奖记录；小程序 / H5 用 canvas，Android 用 SVG）
 - 血型遗传（ABO 遗传概率估算）
 - 车牌城市（省份简称 + 字母查归属地）
 - 身份证号码解析（18 位校验位 / 出生 / 性别）
@@ -135,9 +135,10 @@ npx serve docs                 # 或任意静态服务器，直接打开 docs/in
 ├── docs/                   # 官方网站（纯静态，GitHub Pages 可直接托管这个目录）
 │   ├── index.html          #   由 scripts/website.mjs 生成，不要手改
 │   ├── style.css / main.js #   官网样式与交互（手写维护）
-│   └── screenshots/        #   33 张界面截图（3 个 tab 页 + 30 个工具），由 just shots 生成
+│   └── screenshots/        #   43 张界面截图（3 个 tab 页 + 40 个工具），由 just shots 生成
 ├── scripts/android.mjs     # Android 打包 / 安装（定位 JDK+SDK、同步 bundle、Gradle、adb 装到真机或模拟器）
 ├── scripts/android-icon.py # 从 assets/logo.jpg 生成 mipmap-* 下的 ic_launcher（含圆形图标）
+├── scripts/gen-wheel-audio.py # 合成抽奖转盘的 tick / win 两个 wav（只用标准库，无素材依赖）
 ├── android/                # Android（RN）原生宿主工程（移植自 taro-native-shell 0.73），由 just android 驱动
 │   ├── app/                #   AndroidManifest / MainActivity / 图标 / debug.keystore
 │   ├── build.gradle        #   Gradle 根配置（SDK / NDK 版本、阿里云镜像）
@@ -151,7 +152,8 @@ npx serve docs                 # 或任意静态服务器，直接打开 docs/in
 │   ├── common              # 公共模块（format.ts：数字 / 金额格式化；date.ts：1900 起整数天数的日期计算；
 │   │                       #   storage.ts：本地存储统一入口，RN 端用异步 API + 启动预热的内存缓存）
 │   ├── components          # 公共组件（app-menu：工具页底部菜单；nav-bar：H5 顶部标题 + 返回）
-│   ├── static              # 图片资源（tabBar 图标 8 张 + 置顶图钉 2 张；构建时由 copy 复制到 dist/<平台>/static）
+│   ├── static              # 图片与音效（tabBar 图标 8 张 + 置顶图钉 2 张 + logo；audio/ 下摩斯码与转盘的
+│   │                       #   wav；构建时由 copy 复制到 dist/<平台>/static，音效不能内联 base64）
 │   └── pages
 │       ├── appstore        # 应用商店（tab 首页：搜索名称/简介、置顶 / 取消置顶，lib.ts 承担过滤与置顶存取）
 │       ├── ad              # 广告页（tab，占位）
