@@ -36,7 +36,11 @@ export default defineAppConfig({
     'pages/app/vram/index',
     'pages/app/moon-phase/index',
     'pages/app/relationship/index',
-    'pages/app/timer/index'
+    'pages/app/timer/index',
+    'pages/app/bdp-calc/index',
+    'pages/app/nvr-calc/index',
+    'pages/app/raid-calc/index',
+    'pages/app/time-convert/index'
   ],
   window: {
     backgroundTextStyle: 'light',

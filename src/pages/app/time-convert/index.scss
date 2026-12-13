@@ -1,0 +1,147 @@
+.card-head {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.head-action {
+  font-size: 24rpx;
+  color: #007aff;
+}
+
+.chip-wrap {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  margin-top: 12rpx;
+}
+
+.chip {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  height: 62rpx;
+  padding: 0 20rpx;
+  margin-right: 12rpx;
+  margin-bottom: 12rpx;
+  border: 1rpx solid #e5e5e5;
+  border-radius: 12rpx;
+  background-color: #f7f8fa;
+}
+
+.chip-hover {
+  opacity: 0.7;
+}
+
+.chip-text {
+  font-size: 24rpx;
+  color: #333333;
+}
+
+.input-area {
+  display: block;
+  width: 100%;
+  height: 150rpx;
+  margin-top: 8rpx;
+  padding: 16rpx;
+  box-sizing: border-box;
+  background-color: #f7f8fa;
+  border-radius: 12rpx;
+  font-size: 28rpx;
+  color: #1f2933;
+}
+
+.hint-text {
+  display: block;
+  margin-top: 10rpx;
+  font-size: 22rpx;
+  color: #999999;
+  line-height: 32rpx;
+}
+
+.tip-text {
+  display: block;
+  margin-top: 12rpx;
+  font-size: 22rpx;
+  color: #999999;
+  line-height: 34rpx;
+}
+
+.warn-text {
+  display: block;
+  margin-top: 8rpx;
+  font-size: 23rpx;
+  color: #e54d42;
+  line-height: 34rpx;
+}
+
+/* 大字结果 */
+.hero-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8rpx 0;
+}
+
+.hero-time {
+  font-size: 40rpx;
+  font-weight: bold;
+  color: #007aff;
+}
+
+.hero-sub {
+  margin-top: 8rpx;
+  font-size: 24rpx;
+  color: #666666;
+}
+
+.hero-mode {
+  margin-top: 6rpx;
+  font-size: 22rpx;
+  color: #8a94a6;
+}
+
+/* 结果行 */
+.row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 16rpx 0;
+  border-bottom: 1rpx solid #f0f1f3;
+}
+
+.row-hover {
+  background-color: #f7f8fa;
+}
+
+.row-label {
+  width: 190rpx;
+  font-size: 24rpx;
+  color: #8a94a6;
+}
+
+.row-value {
+  flex: 1;
+  font-size: 24rpx;
+  color: #1f2933;
+}
+
+/* 空状态 */
+.empty-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20rpx 0;
+}
+
+.empty-icon {
+  font-size: 56rpx;
+}
+
+.empty-text {
+  margin-top: 12rpx;
+  font-size: 24rpx;
+  color: #999999;
+}

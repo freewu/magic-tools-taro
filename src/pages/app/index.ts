@@ -52,5 +52,9 @@ export const appList: AppItem[] = [
   { name: '大模型显存', icon: '🧠', desc: '按参数量、精度与上下文估算推理 / 训练显存占用', path: 'vram/index', query: '' },
   { name: '月相日历', icon: '🌙', desc: '查每月新月、满月日期与当天月相盈亏', path: 'moon-phase/index', query: '' },
   { name: '亲戚称呼', icon: '👪', desc: '一步步选关系查称谓，也能输入称谓反查关系链', path: 'relationship/index', query: '' },
-  { name: '计时器', icon: '⏲️', desc: '正计时秒表，可暂停、分段记时并保存历史', path: 'timer/index', query: '' }
+  { name: '计时器', icon: '⏲️', desc: '正计时秒表，可暂停、分段记时并保存历史', path: 'timer/index', query: '' },
+  { name: '带宽时延积', icon: '📶', desc: '带宽 × RTT 算 BDP，给出 TCP 窗口下限建议', path: 'bdp-calc/index', query: '' },
+  { name: 'NVR 存储', icon: '📹', desc: '按路数、码率、天数估算监控录像容量与硬盘块数', path: 'nvr-calc/index', query: '' },
+  { name: 'RAID 容量', icon: '💽', desc: 'RAID0/1/5/6/10/50/60 可用容量、冗余与容错', path: 'raid-calc/index', query: '' },
+  { name: '时间转换', icon: '🕰️', desc: '时间戳、日期与 GPS/北斗周秒、儒略日互转', path: 'time-convert/index', query: '' }
 ]

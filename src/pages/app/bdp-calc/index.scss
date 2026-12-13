@@ -1,0 +1,275 @@
+.card-head {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.head-action {
+  font-size: 24rpx;
+  color: #007aff;
+}
+
+/* 单位 / 预设 chip */
+.chip-wrap {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  margin-top: 16rpx;
+}
+
+.chip-wrap-tight {
+  margin-top: 10rpx;
+}
+
+.chip {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  height: 60rpx;
+  padding: 0 20rpx;
+  margin-right: 12rpx;
+  margin-bottom: 8rpx;
+  border: 1rpx solid #e5e5e5;
+  border-radius: 30rpx;
+  background-color: #f7f8fa;
+}
+
+.chip-small {
+  height: 52rpx;
+  padding: 0 24rpx;
+}
+
+.chip-active {
+  border-color: #007aff;
+  background-color: #eaf2ff;
+}
+
+.chip-hover {
+  opacity: 0.7;
+}
+
+.chip-text {
+  font-size: 26rpx;
+  color: #666666;
+}
+
+.chip-text-active {
+  color: #007aff;
+}
+
+/* 输入行 */
+.field-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-top: 16rpx;
+}
+
+.field-label {
+  width: 170rpx;
+  font-size: 28rpx;
+  color: #1f2933;
+}
+
+.input-box {
+  flex: 1;
+  height: 76rpx;
+  padding: 0 20rpx;
+  box-sizing: border-box;
+  background-color: #f7f8fa;
+  border-radius: 12rpx;
+  font-size: 30rpx;
+  color: #1f2933;
+}
+
+.unit-text {
+  margin-left: 16rpx;
+  font-size: 24rpx;
+  color: #8a94a6;
+}
+
+.sub-label {
+  display: block;
+  margin-top: 20rpx;
+  font-size: 24rpx;
+  color: #8a94a6;
+}
+
+.hint-text {
+  display: block;
+  margin-top: 12rpx;
+  font-size: 22rpx;
+  color: #999999;
+  line-height: 32rpx;
+}
+
+/* 结果 */
+.result-label {
+  display: block;
+  font-size: 24rpx;
+  color: #8a94a6;
+}
+
+.result-value {
+  display: block;
+  margin-top: 6rpx;
+  font-size: 52rpx;
+  font-weight: bold;
+  color: #ff9800;
+}
+
+.result-note {
+  display: block;
+  margin-top: 8rpx;
+  font-size: 22rpx;
+  color: #8a94a6;
+}
+
+.stat-row {
+  display: flex;
+  flex-direction: row;
+  margin-top: 20rpx;
+  padding-top: 18rpx;
+  border-top: 1rpx solid #f0f2f5;
+}
+
+.stat-cell {
+  flex: 1;
+}
+
+.stat-label {
+  display: block;
+  font-size: 22rpx;
+  color: #8a94a6;
+}
+
+.stat-value {
+  display: block;
+  margin-top: 6rpx;
+  font-size: 26rpx;
+  font-weight: bold;
+  color: #1f2933;
+}
+
+.tip-box {
+  margin-top: 20rpx;
+  padding: 18rpx;
+  background-color: #eaf9f6;
+  border-radius: 12rpx;
+}
+
+.tip-title {
+  display: block;
+  font-size: 24rpx;
+  font-weight: bold;
+  color: #12b5a5;
+}
+
+.tip-body {
+  display: block;
+  margin-top: 8rpx;
+  font-size: 24rpx;
+  color: #4a5568;
+  line-height: 36rpx;
+}
+
+/* 明细行 */
+.row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 16rpx 0;
+  border-bottom: 1rpx solid #f0f1f3;
+}
+
+.row-hover {
+  background-color: #f7f8fa;
+}
+
+.row-label {
+  width: 170rpx;
+  font-size: 24rpx;
+  color: #8a94a6;
+}
+
+.row-value {
+  flex: 1;
+  font-size: 24rpx;
+  color: #1f2933;
+  line-height: 34rpx;
+}
+
+/* 空状态 */
+.empty-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20rpx 0;
+}
+
+.empty-icon {
+  font-size: 56rpx;
+  color: #c9cfd8;
+}
+
+.empty-text {
+  margin-top: 12rpx;
+  font-size: 26rpx;
+  color: #999999;
+  text-align: center;
+  line-height: 38rpx;
+}
+
+.empty-warn {
+  color: #e54d42;
+}
+
+/* 公式 */
+.formula-box {
+  margin-top: 12rpx;
+  padding: 18rpx;
+  background-color: #f7f8fa;
+  border-radius: 12rpx;
+}
+
+.formula-line {
+  display: block;
+  font-size: 24rpx;
+  color: #4a5568;
+  line-height: 38rpx;
+}
+
+/* 参考表 */
+.ref-cell {
+  flex: 1;
+}
+
+.ref-name {
+  display: block;
+  font-size: 26rpx;
+  color: #1f2933;
+}
+
+.ref-note {
+  display: block;
+  margin-top: 4rpx;
+  font-size: 22rpx;
+  color: #999999;
+}
+
+.ref-value {
+  font-size: 24rpx;
+  font-weight: bold;
+  color: #007aff;
+  text-align: right;
+}
+
+.tip-text {
+  display: block;
+  margin-top: 10rpx;
+  font-size: 24rpx;
+  color: #666666;
+  line-height: 38rpx;
+}
