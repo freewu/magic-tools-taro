@@ -56,5 +56,7 @@ export const appList: AppItem[] = [
   { name: '带宽时延积', icon: '📶', desc: '带宽 × RTT 算 BDP，给出 TCP 窗口下限建议', path: 'bdp-calc/index', query: '' },
   { name: 'NVR 存储', icon: '📹', desc: '按路数、码率、天数估算监控录像容量与硬盘块数', path: 'nvr-calc/index', query: '' },
   { name: 'RAID 容量', icon: '💽', desc: 'RAID0/1/5/6/10/50/60 可用容量、冗余与容错', path: 'raid-calc/index', query: '' },
-  { name: '时间转换', icon: '🕰️', desc: '时间戳、日期与 GPS/北斗周秒、儒略日互转', path: 'time-convert/index', query: '' }
+  { name: '时间转换', icon: '🕰️', desc: '时间戳、日期与 GPS/北斗周秒、儒略日互转', path: 'time-convert/index', query: '' },
+  { name: '景深计算器', icon: '📷', desc: '按画幅、焦距、光圈与对焦距离算超焦距、前后景深与总景深', path: 'depth-of-field/index', query: '' },
+  { name: 'GPA 计算器', icon: '🎓', desc: '按学分与成绩算 GPA、加权与算术平均分，支持 4.0 / 5.0 制', path: 'gpa-calc/index', query: '' }
 ]

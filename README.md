@@ -16,7 +16,7 @@
   <tr><td align="center" width="33%"><img src="docs/screenshots/appstore.jpg" width="168" alt="应用商店" /><br /><sub>应用商店</sub></td><td align="center" width="33%"><img src="docs/screenshots/settings.jpg" width="168" alt="设置" /><br /><sub>设置</sub></td><td align="center" width="33%"><img src="docs/screenshots/about.jpg" width="168" alt="关于" /><br /><sub>关于</sub></td></tr>
 </table>
 
-**全部工具（44 个，按分类）**
+**全部工具（46 个，按分类）**
 
 <sub><strong>财务计算</strong> · 工资、房贷、存款、退休金，输入数字直接出结果</sub>
 
@@ -69,7 +69,7 @@
   <tr><td align="center" width="25%"><img src="docs/screenshots/roman-numeral.jpg" width="128" alt="罗马数字" /><br /><sub>罗马数字</sub></td><td align="center" width="25%"><img src="docs/screenshots/zodiac-age.jpg" width="128" alt="生肖年龄" /><br /><sub>生肖年龄</sub></td><td align="center" width="25%"><img src="docs/screenshots/shelf-life.jpg" width="128" alt="保质期计算" /><br /><sub>保质期计算</sub></td><td align="center" width="25%"><img src="docs/screenshots/codec.jpg" width="128" alt="常用编码" /><br /><sub>常用编码</sub></td></tr>
   <tr><td align="center" width="25%"><img src="docs/screenshots/morse.jpg" width="128" alt="摩斯码" /><br /><sub>摩斯码</sub></td><td align="center" width="25%"><img src="docs/screenshots/image-split.jpg" width="128" alt="图片分割" /><br /><sub>图片分割</sub></td><td align="center" width="25%"><img src="docs/screenshots/vram.jpg" width="128" alt="大模型显存" /><br /><sub>大模型显存</sub></td><td align="center" width="25%"><img src="docs/screenshots/moon-phase.jpg" width="128" alt="月相日历" /><br /><sub>月相日历</sub></td></tr>
   <tr><td align="center" width="25%"><img src="docs/screenshots/relationship.jpg" width="128" alt="亲戚称呼" /><br /><sub>亲戚称呼</sub></td><td align="center" width="25%"><img src="docs/screenshots/timer.jpg" width="128" alt="计时器" /><br /><sub>计时器</sub></td><td align="center" width="25%"><img src="docs/screenshots/bdp-calc.jpg" width="128" alt="带宽时延积" /><br /><sub>带宽时延积</sub></td><td align="center" width="25%"><img src="docs/screenshots/nvr-calc.jpg" width="128" alt="NVR 存储" /><br /><sub>NVR 存储</sub></td></tr>
-  <tr><td align="center" width="25%"><img src="docs/screenshots/raid-calc.jpg" width="128" alt="RAID 容量" /><br /><sub>RAID 容量</sub></td><td align="center" width="25%"><img src="docs/screenshots/time-convert.jpg" width="128" alt="时间转换" /><br /><sub>时间转换</sub></td><td width="25%"></td><td width="25%"></td></tr>
+  <tr><td align="center" width="25%"><img src="docs/screenshots/raid-calc.jpg" width="128" alt="RAID 容量" /><br /><sub>RAID 容量</sub></td><td align="center" width="25%"><img src="docs/screenshots/time-convert.jpg" width="128" alt="时间转换" /><br /><sub>时间转换</sub></td><td align="center" width="25%"><img src="docs/screenshots/depth-of-field.jpg" width="128" alt="景深计算器" /><br /><sub>景深计算器</sub></td><td align="center" width="25%"><img src="docs/screenshots/gpa-calc.jpg" width="128" alt="GPA 计算器" /><br /><sub>GPA 计算器</sub></td></tr>
 </table>
 
 <!-- screenshots:end -->

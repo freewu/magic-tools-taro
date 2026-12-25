@@ -40,7 +40,9 @@ export default defineAppConfig({
     'pages/app/bdp-calc/index',
     'pages/app/nvr-calc/index',
     'pages/app/raid-calc/index',
-    'pages/app/time-convert/index'
+    'pages/app/time-convert/index',
+    'pages/app/depth-of-field/index',
+    'pages/app/gpa-calc/index'
   ],
   window: {
     backgroundTextStyle: 'light',
